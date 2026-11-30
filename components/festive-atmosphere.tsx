@@ -5,7 +5,7 @@ import { Snowflake } from "lucide-react";
 import "./festive-atmosphere.css";
 
 // Deterministic particles: matching server/client HTML without a heavy canvas or dependency.
-const flakes = Array.from({ length: 29 }, (_, index) => ({
+const flakes = Array.from({ length: 17 }, (_, index) => ({
   left: (index * 37 + 11) % 100,
   size: 3 + (index % 4) * 1.55,
   duration: 13 + (index % 6) * 3,
@@ -13,7 +13,7 @@ const flakes = Array.from({ length: 29 }, (_, index) => ({
   drift: (index % 2 === 0 ? 1 : -1) * (15 + (index % 5) * 12),
   opacity: .2 + (index % 4) * .12,
 }));
-const lights = Array.from({ length: 17 }, (_, index) => index);
+const lights = Array.from({ length: 13 }, (_, index) => index);
 
 export function FestiveAtmosphere() {
   const root = useRef<HTMLDivElement>(null);
