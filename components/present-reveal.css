@@ -23,6 +23,6 @@
 .present-reveal-confetti{position:absolute;left:0;right:0;top:42px;height:100px;pointer-events:none;z-index:4}
 .present-reveal-confetti i{position:absolute;top:48px;left:50%;width:6px;height:10px;border-radius:2px;background:#d99c50;opacity:0;--angle:calc(var(--piece)*30deg);animation:present-confetti .9s ease-out both;animation-delay:calc(var(--piece)*26ms)}
 .present-reveal-confetti i:nth-child(3n){background:#bc4554}.present-reveal-confetti i:nth-child(3n+1){background:#6fa883}
-@keyframes present-confetti{0%{transform:translate(0,0) rotate(0deg);opacity:1}100%{transform:rotate(calc(var(--piece)*53deg)) translate(calc((var(--piece) - 5)*-14px),calc((var(--piece) - 5)*9px));opacity:0}}
+@keyframes present-confetti{0%{transform:translate(0,0) rotate(0deg);opacity:1}100%{transform:translate(var(--tx),var(--ty)) rotate(280deg);opacity:0}}
 @keyframes present-message-appear{0%{opacity:0;transform:translateY(14px) scale(.96)}100%{opacity:1;transform:translateY(0) scale(1)}}
 @media(prefers-reduced-motion:reduce){.present-reveal-art,.present-reveal-lid,.present-reveal-bow,.present-reveal-closed{transition:none!important}.present-reveal-message{animation:none!important}.present-reveal-confetti{display:none!important}}
