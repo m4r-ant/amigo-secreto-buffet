@@ -23,6 +23,10 @@ Aplicación web para organizar un intercambio de regalos navideños y distribuir
 
 **Importante:** los sorteos definitivos se ejecutarán en el servidor. Nunca se publicarán en HTML, JavaScript del cliente ni en un repositorio las asignaciones privadas de personas reales.
 
+## Guía detallada para Windows
+
+Consulta [GUIA_PRUEBAS_WINDOWS.md](./GUIA_PRUEBAS_WINDOWS.md) para instalar, ejecutar y probar la animación interactiva paso a paso.
+
 ## Ejecutar localmente
 
 Requiere Node.js 20.9 o superior.
