@@ -70,6 +70,7 @@ export function ChristmasFoilCard() {
     elapsed.current = 0;
     pointerStart.current = null;
     touchAxis.current = false;
+    if (card.current) { card.current.dataset.x = "0"; card.current.dataset.y = "0"; }
     writeTilt(REST);
   }, [stopFrame, writeTilt]);
 
@@ -108,12 +109,11 @@ export function ChristmasFoilCard() {
     const rect = el.getBoundingClientRect();
     const cx = rect.left + rect.width / 2;
     const cy = rect.top + rect.height / 2;
-    writeTilt({
-      x: clamp((clientX - cx) / (window.innerWidth / 2)),
-      y: clamp((clientY - cy) / (window.innerHeight / 2)),
-      shine: clamp((clientX - rect.left) / rect.width, 0, 1),
-      hover: 1,
-    });
+    const x = clamp((clientX - cx) / (window.innerWidth / 2));
+    const y = clamp((clientY - cy) / (window.innerHeight / 2));
+    el.dataset.x = String(x);
+    el.dataset.y = String(y);
+    writeTilt({ x, y, shine: clamp((clientX - rect.left) / rect.width, 0, 1), hover: 1 });
   }, [writeTilt]);
 
   const interrupt = useCallback(() => {
