@@ -84,6 +84,33 @@ En la portada:
 
 La demostración requiere que la tarjeta y el navegador estén visibles. No se utilizan resultados privados ni datos reales.
 
+## Compilación lenta en Windows (Next.js 15)
+
+Desde el 30 de noviembre de 2026, `npm run dev` usa **Turbopack**, el compilador optimizado de Next.js 15. En caso de problemas, puedes volver al compilador anterior con `npm run dev:webpack`.
+
+Si ves `✓ Ready` seguido de `○ Compiling /organizar ...`, el servidor ya arrancó: Next.js compila la página cuando la visitas por primera vez. Eso no constituye un error por sí solo.
+
+Si la página no responde, detén el servidor con `Ctrl + C`. En PowerShell, ejecuta:
+
+```powershell
+# Desde la raíz del proyecto
+Remove-Item -Recurse -Force .next -ErrorAction SilentlyContinue
+npm run dev
+```
+
+En otra terminal verifica la respuesta:
+
+```powershell
+curl.exe -I http://localhost:3000/organizar
+```
+
+- Si recibes **HTTP/1.1 200 OK** o un estado HTTP correcto, el servidor responde.
+- Si el comando tampoco responde, revisa el mensaje completo de la terminal de Next.js y prueba `npm run dev:webpack`.
+- Si `npm run build` funciona y `npm run dev` no, el problema está en el flujo de desarrollo local, no necesariamente en el código de la ruta.
+- Defender y otros antivirus pueden ralentizar la lectura y compilación en Windows. No desactives la protección general del equipo.
+
+Puedes verificar también el uso de memoria del proceso y ejecutar `node -v`. Comparte el error de consola o el resultado de `curl.exe` para identificar dónde se interrumpe.
+
 ## 7. Compilar para producción (opcional)
 
 Detén el servidor de desarrollo y ejecuta:
