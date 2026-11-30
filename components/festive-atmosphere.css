@@ -21,3 +21,9 @@
 @keyframes festive-bulb-glow{0%,100%{filter:brightness(.7)}52%{filter:brightness(1.35)}}
 @media(max-width:760px){.festive-light-string{left:0;right:0}.festive-light:nth-child(2n){display:none}.festive-light{width:11px}.festive-snow-toggle{right:18px;bottom:28px;font-size:10px}}
 @media(prefers-reduced-motion:reduce){.festive-light,.festive-bulb,.festive-snowflake{animation:none!important;will-change:auto!important}.festive-snow-field{display:none}.festive-snow-toggle{transition:none!important}}
+/* Premium, quieter holiday ambience */
+.festive-light-string { opacity: .65; }
+.festive-light-string::before { opacity: .65; }
+.festive-snowflake { background: #f4f4e9; box-shadow: 0 0 5px #ffffff33; }
+.festive-snow-toggle { bottom: 24px; right: clamp(18px,calc((100vw - 1160px)/2),12vw); border-color: #e3c98e66; background: rgba(12,37,28,.78); }
+@media(max-width:760px){.festive-light-string{opacity:.49}.festive-snow-toggle{right:16px;bottom:18px;}}
