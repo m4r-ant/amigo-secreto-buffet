@@ -11,12 +11,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       - name: Use Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
           node-version: 22
+          package-manager-cache: false
       - name: Install dependencies
         run: npm install --no-audit --no-fund
       - name: Build Next.js project
         run: npm run build
+      - name: Smoke test routes
+        run: |
+          npm run start > next-server.log 2>&1 &
+          echo $! > next-server.pid
+          for attempt in $(seq 1 25); do
+            if curl -fsS http://localhost:3000/ > /dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          curl -fsS http://localhost:3000/ > /dev/null
+          curl -fsS http://localhost:3000/participar > /dev/null
+          curl -fsS http://localhost:3000/organizar > /dev/null
+      - name: Stop server
+        if: always()
+        run: |
+          if [ -f next-server.pid ]; then kill "$(cat next-server.pid)" || true; fi
