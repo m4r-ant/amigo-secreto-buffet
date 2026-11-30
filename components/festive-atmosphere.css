@@ -1,5 +1,5 @@
 /* Seasonal ambience is scoped to the home hero only. */
-.festive-atmosphere{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+.festive-atmosphere{position:absolute;inset:0;z-index:3;overflow:hidden;pointer-events:none}
 .festive-light-string{position:absolute;top:0;left:3%;right:3%;height:44px;display:flex;justify-content:space-around;z-index:1}
 .festive-light-string::before{content:"";position:absolute;top:4px;left:0;right:0;height:15px;border-top:1px solid rgba(221,195,135,.42);border-radius:0 0 50% 50%;pointer-events:none}
 .festive-light{position:relative;width:13px;height:36px;display:flex;align-items:flex-end;justify-content:center;transform-origin:50% 0;animation:festive-garland-sway 6s ease-in-out infinite alternate}
