@@ -17,7 +17,7 @@ export function PresentReveal({ opened }: { opened: boolean }) {
       </div>
       {opened && (
         <div className="present-reveal-confetti" aria-hidden="true">
-          {confetti.map((index) => <i key={index} style={{ "--piece": index, "--tx": `${Math.round(Math.cos(index * Math.PI / 6) * 112)}px`, "--ty": `${Math.round(Math.sin(index * Math.PI / 6) * 54 - 23)}px` } as CSSProperties}/>)}
+          {confetti.map((index) => <i key={index} style={{ "--tx": `${Math.round(Math.cos(index * Math.PI / 6) * 112)}px`, "--ty": `${Math.round(Math.sin(index * Math.PI / 6) * 54 - 23)}px`, animationDelay: `${index * 26}ms` } as CSSProperties}/>)}
         </div>
       )}
       <div className="present-reveal-closed" aria-hidden={opened}>
