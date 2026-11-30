@@ -1,7 +1,7 @@
 import Link from "next/link";
 import {
-  ArrowRight, ArrowUpRight, CalendarDays, Check, ChevronRight,
-  Gift, Heart, LockKeyhole, MailOpen, ShieldCheck, Sparkles,
+  ArrowRight, ArrowUpRight, CalendarDays, Check,
+  Gift, Heart, LockKeyhole, ShieldCheck, Sparkles,
   TreePine, UtensilsCrossed, UsersRound,
 } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
