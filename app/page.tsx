@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Gift, Heart, PartyPopper, Sparkles, UtensilsCrossed, CheckCircle2, Snowflake, Star, WandSparkles, ShieldCheck } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { ChristmasFoilCard } from "@/components/christmas-foil-card";
 const steps=[
 {number:"01",icon:Heart,title:"Reúne a tu gente",text:"Crea tu celebración y comparte un enlace mágico para invitar a todos."},
 {number:"02",icon:Gift,title:"Descubre tu secreto",text:"Cada invitado conoce en privado a quién le toca sorprender."},
@@ -24,7 +25,7 @@ export default function Home() {
  <div className="hero-visual" aria-label="Ilustración decorativa de regalo de Navidad">
  <div className="visual-orbit visual-orbit-one"/><div className="visual-orbit visual-orbit-two"/>
  <span className="orbit-star star-a">✦</span><span className="orbit-star star-b">✧</span><span className="orbit-star star-c">✳</span>
- <div className="gift-scene"><div className="gift-glow"/><div className="gift-bow"><span/><span/></div><div className="gift-lid"><span/></div><div className="gift-box"><div className="gift-ribbon"/></div><div className="gift-shadow"/></div>
+ <ChristmasFoilCard/>
  <div className="floating-tag floating-tag-top"><span className="tag-icon">🎁</span><span>¡Sorpresa garantizada!<small>Tu amigo secreto te espera</small></span></div>
  <div className="floating-tag floating-tag-bottom"><span className="tag-icon">🍽️</span><span>Buffet organizado<small>Todos llevan algo especial</small></span></div>
  </div>
