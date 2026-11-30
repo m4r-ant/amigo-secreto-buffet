@@ -1,0 +1,10 @@
+/* Small festive status indicator: uses the existing demo form state, no fake loading. */
+.candy-prep-meter{background:#fffdf8;border:1px solid #eee5d4;border-radius:13px;padding:15px 20px;margin:0 0 22px;box-shadow:0 8px 20px #26382608}
+.candy-prep-header{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:12px;color:#4e604f;margin-bottom:10px}
+.candy-prep-header strong{color:#275c40;font-size:12px}
+.candy-prep-track{height:12px;overflow:hidden;border-radius:999px;background:#ede8de;box-shadow:inset 0 1px 3px #49351916}
+.candy-prep-fill{height:100%;border-radius:inherit;background:repeating-linear-gradient(-45deg,#b9374c 0px,#b9374c 10px,#fff3d7 10px,#fff3d7 19px,#28704c 19px,#28704c 29px,#fff3d7 29px,#fff3d7 38px);box-shadow:0 0 10px #b9374c33;transition:width .65s cubic-bezier(.22,1,.36,1)}
+.candy-prep-meter>p{font-size:10px;color:#8a9588;margin:9px 0 0;line-height:1.6}
+.preview-success{animation:candy-prep-pop .45s cubic-bezier(.2,1,.3,1) both}
+@keyframes candy-prep-pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.candy-prep-fill{transition:none!important}.preview-success{animation:none!important}}
