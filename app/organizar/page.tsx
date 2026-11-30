@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowLeft, CalendarDays, Users, Gift, UtensilsCrossed, Plus, CheckCircle2, Sparkles } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import "@/components/organizer-festive.css";
 const starters=["Andrea","María","Carlos","Lucía","Pedro","Valeria"];
 const dishes=["Arroz árabe","Chancho al horno","Ensalada navideña","Bebidas","Panetón","Puré de manzana"];
 export default function Organize() {
@@ -13,10 +14,13 @@ export default function Organize() {
  const [people,setPeople]=useState(starters);
  const [newName,setNewName]=useState("");
  const [created,setCreated]=useState(false);
+ const basicsValid = Boolean(eventName.trim() && date && Number.isFinite(Number(budget)) && Number(budget) >= 0);
+ const setupSteps = Number(basicsValid) + Number(people.length >= 2) + Number(created && basicsValid && people.length >= 2);
  const addParticipant=()=>{const name=newName.trim();if(name && name.length<=50 && !people.some(p=>p.toLocaleLowerCase()===name.toLocaleLowerCase())){setPeople(old=>[...old,name]);setNewName("");setCreated(false)}};
  return <div className="site-shell app-page"><SiteHeader/><main className="container dashboard-main">
  <Link href="/" className="back-link"><ArrowLeft size={16}/> Volver al inicio</Link>
  <div className="dashboard-header"><div><div className="eyebrow eyebrow-dark"><Sparkles size={13}/> PANEL DEL ORGANIZADOR · DEMO</div><h1>Organiza tu Navidad <span>✨</span></h1><p>Prepara los detalles de tu fiesta. Esta configuración es solo una simulación local.</p></div><span className="demo-badge">Vista demo · Sin datos guardados</span></div>
+ <div className="candy-prep-meter"><div className="candy-prep-header"><span>Preparación de la celebración</span><strong>{setupSteps} de 3 pasos</strong></div><div className="candy-prep-track" role="progressbar" aria-label="Avance de la configuración de demostración" aria-valuemin={0} aria-valuemax={3} aria-valuenow={setupSteps}><div className="candy-prep-fill" style={{width:`${setupSteps / 3 * 100}%`}}/></div><p>Completa datos, confirma participantes y previsualiza. Es una simulación sin guardado.</p></div>
  <div className="organizer-grid">
  <article className="dashboard-card"><div className="card-head"><span className="circle-icon green"><CalendarDays size={22}/></span></div><h2>Detalles del evento</h2><p>Personaliza tu próxima celebración.</p>
  <div className="form-stack"><label>Nombre del evento<input value={eventName} maxLength={80} onChange={e=>{setEventName(e.target.value);setCreated(false)}}/></label><label>Fecha del evento<input type="date" value={date} onChange={e=>{setDate(e.target.value);setCreated(false)}}/></label><label>Presupuesto de regalo (S/)<input type="number" min="0" max="100000" value={budget} onChange={e=>{setBudget(e.target.value);setCreated(false)}}/></label></div>
