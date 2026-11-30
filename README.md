@@ -23,6 +23,10 @@ Aplicación web para organizar un intercambio de regalos navideños y distribuir
 
 **Importante:** los sorteos definitivos se ejecutarán en el servidor. Nunca se publicarán en HTML, JavaScript del cliente ni en un repositorio las asignaciones privadas de personas reales.
 
+## Diseño y animaciones navideñas
+
+Consulta [ANIMACIONES_NAVIDENAS.md](./ANIMACIONES_NAVIDENAS.md) para conocer los efectos integrados, sus fuentes de inspiración y cómo probarlos.
+
 ## Guía detallada para Windows
 
 Consulta [GUIA_PRUEBAS_WINDOWS.md](./GUIA_PRUEBAS_WINDOWS.md) para instalar, ejecutar y probar la animación interactiva paso a paso.
