@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import "./present-reveal.css";
 
 const confetti = Array.from({ length: 12 }, (_, index) => index);
@@ -16,7 +17,7 @@ export function PresentReveal({ opened }: { opened: boolean }) {
       </div>
       {opened && (
         <div className="present-reveal-confetti" aria-hidden="true">
-          {confetti.map((index) => <i key={index} style={{ "--piece": index } as React.CSSProperties}/>)}
+          {confetti.map((index) => <i key={index} style={{ "--piece": index, "--tx": `${Math.round(Math.cos(index * Math.PI / 6) * 112)}px`, "--ty": `${Math.round(Math.sin(index * Math.PI / 6) * 54 - 23)}px` } as CSSProperties}/>)}
         </div>
       )}
       <div className="present-reveal-closed" aria-hidden={opened}>
