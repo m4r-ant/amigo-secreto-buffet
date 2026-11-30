@@ -1,0 +1,28 @@
+/* Original animated gift reveal. It only changes the demo's visible surprise. */
+.present-reveal{position:relative;min-height:214px;border:1px dashed #e2d7bf;background:radial-gradient(circle at 50% 38%,#fffdf7 0%,#fdf6eb 72%,#f8efde 100%);border-radius:13px;overflow:hidden;margin-bottom:18px;isolation:isolate}
+.present-reveal-art{position:absolute;top:14px;left:50%;width:148px;height:136px;transform:translateX(-50%);z-index:2;pointer-events:none;transition:transform .7s cubic-bezier(.21,1,.35,1),opacity .45s}
+.present-reveal-halo{position:absolute;inset:0;background:radial-gradient(circle,#f7d38b55,transparent 68%)}
+.present-reveal-shadow{position:absolute;width:100px;height:13px;left:24px;top:116px;background:#3c31252c;border-radius:50%;filter:blur(8px)}
+.present-reveal-box{position:absolute;left:28px;top:51px;width:94px;height:75px;border-radius:4px 4px 8px 8px;background:linear-gradient(120deg,#cc455d,#a52745 76%,#721c37);box-shadow:inset -9px 0 #7f26364d,0 11px 17px #583a3030}
+.present-reveal-ribbon{position:absolute;inset:0;left:39px;width:17px;background:linear-gradient(90deg,#ad7c35,#f5d68d,#c59c4f)}
+.present-reveal-lid{position:absolute;left:21px;top:40px;width:108px;height:27px;border-radius:3px;background:linear-gradient(160deg,#dc5b69,#ad2b46);box-shadow:inset 0 -7px #7b213b4c;transform-origin:12% 90%;transition:transform .65s cubic-bezier(.22,1,.36,1)}
+.present-reveal-lid span{display:block;height:100%;width:18px;background:linear-gradient(90deg,#b58137,#ffe0a3,#b98538);margin:auto}
+.present-reveal-bow{position:absolute;top:13px;width:42px;height:37px;border:9px solid #e8be72;z-index:2;border-radius:60% 15% 60% 20%;box-shadow:0 2px 4px #482b2a25;transition:transform .6s}
+.present-reveal-bow-left{left:37px;transform:rotate(40deg)}.present-reveal-bow-right{right:37px;transform:scaleX(-1) rotate(40deg)}
+.present-reveal-knot{position:absolute;left:69px;top:34px;width:15px;height:15px;border-radius:50%;background:#f1cf87;z-index:3}
+.present-reveal-closed{position:absolute;left:12px;right:12px;bottom:20px;text-align:center;color:#8d765c;font-size:12px;transition:opacity .2s}
+.present-reveal-message{position:absolute;left:14px;right:14px;top:40px;z-index:3;text-align:center;animation:present-message-appear .55s .34s both}
+.present-reveal-message span{font-size:9px;letter-spacing:1.2px;font-weight:800;color:#957548}
+.present-reveal-message strong{display:block;margin:12px 0 6px;font:700 24px Georgia,serif;color:#792d42}
+.present-reveal-message p{font-size:11px;line-height:1.6;color:#735d50;max-width:225px;margin:0 auto}
+.present-reveal.is-open .present-reveal-lid{transform:translate(-30px,-61px) rotate(-24deg)}
+.present-reveal.is-open .present-reveal-art{transform:translateX(-50%) translateY(41px) scale(.82);opacity:.2}
+.present-reveal.is-open .present-reveal-bow-left{transform:translate(-7px,-32px) rotate(12deg)}
+.present-reveal.is-open .present-reveal-bow-right{transform:translate(7px,-32px) scaleX(-1) rotate(12deg)}
+.present-reveal.is-open .present-reveal-closed{opacity:0}
+.present-reveal-confetti{position:absolute;left:0;right:0;top:42px;height:100px;pointer-events:none;z-index:4}
+.present-reveal-confetti i{position:absolute;top:48px;left:50%;width:6px;height:10px;border-radius:2px;background:#d99c50;opacity:0;--angle:calc(var(--piece)*30deg);animation:present-confetti .9s ease-out both;animation-delay:calc(var(--piece)*26ms)}
+.present-reveal-confetti i:nth-child(3n){background:#bc4554}.present-reveal-confetti i:nth-child(3n+1){background:#6fa883}
+@keyframes present-confetti{0%{transform:translate(0,0) rotate(0deg);opacity:1}100%{transform:rotate(calc(var(--piece)*53deg)) translate(calc((var(--piece) - 5)*-14px),calc((var(--piece) - 5)*9px));opacity:0}}
+@keyframes present-message-appear{0%{opacity:0;transform:translateY(14px) scale(.96)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.present-reveal-art,.present-reveal-lid,.present-reveal-bow,.present-reveal-closed{transition:none!important}.present-reveal-message{animation:none!important}.present-reveal-confetti{display:none!important}}
