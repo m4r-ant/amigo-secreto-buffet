@@ -1,0 +1,23 @@
+/* Seasonal ambience is scoped to the home hero only. */
+.festive-atmosphere{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+.festive-light-string{position:absolute;top:0;left:3%;right:3%;height:44px;display:flex;justify-content:space-around;z-index:1}
+.festive-light-string::before{content:"";position:absolute;top:4px;left:0;right:0;height:15px;border-top:1px solid rgba(221,195,135,.42);border-radius:0 0 50% 50%;pointer-events:none}
+.festive-light{position:relative;width:13px;height:36px;display:flex;align-items:flex-end;justify-content:center;transform-origin:50% 0;animation:festive-garland-sway 6s ease-in-out infinite alternate}
+.festive-light::before{content:"";position:absolute;top:7px;left:6px;width:1px;height:11px;background:rgba(221,195,135,.55)}
+.festive-bulb{display:block;width:10px;height:14px;border-radius:48% 48% 50% 50%;background:#f6bf77;box-shadow:0 0 9px 2px #f6bf7780,0 0 21px #f6bf7722;animation:festive-bulb-glow 3.8s ease-in-out infinite alternate}
+.festive-light:nth-child(4n+2) .festive-bulb{background:#a6dca9;box-shadow:0 0 10px 2px #a6dca962;animation-delay:-1.2s}
+.festive-light:nth-child(4n+3) .festive-bulb{background:#ee8d91;box-shadow:0 0 10px 2px #ee8d9170;animation-delay:-2.2s}
+.festive-light:nth-child(4n+4) .festive-bulb{background:#fff0ca;box-shadow:0 0 10px 2px #fff0ca8c;animation-delay:-2.8s}
+.festive-snow-field{position:absolute;inset:0;opacity:1;transition:opacity .3s ease}
+.festive-snow-field[data-enabled="false"]{opacity:0}
+.festive-snowflake{position:absolute;top:-35px;border-radius:50%;background:#e9f3ed;box-shadow:0 0 6px rgba(247,251,242,.44);animation:festive-snow-fall 19s linear infinite;will-change:transform}
+.festive-light-string[data-running="false"] .festive-light,.festive-light-string[data-running="false"] .festive-bulb,.festive-snow-field[data-running="false"] .festive-snowflake{animation-play-state:paused}
+.festive-snow-toggle{position:absolute;bottom:39px;right:clamp(18px,calc((100vw - 1130px)/2),12vw);z-index:3;pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:130px;background:rgba(9,34,25,.62);border:1px solid rgba(245,220,170,.4);color:#f2e3c7;border-radius:999px;padding:9px 15px;font-size:11px;font-weight:700;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background-color .18s, border-color .18s}
+.festive-snow-toggle:hover{background:rgba(20,63,45,.88);border-color:rgba(245,220,170,.8)}
+.festive-snow-toggle:focus-visible{outline:3px solid #f6d58e;outline-offset:3px}
+.festive-snow-toggle:disabled{opacity:.75;cursor:not-allowed}
+@keyframes festive-snow-fall{0%{transform:translate3d(0,-20px,0)}100%{transform:translate3d(var(--festive-drift),1350px,0)}}
+@keyframes festive-garland-sway{0%{transform:rotate(-2deg)}100%{transform:rotate(2deg)}}
+@keyframes festive-bulb-glow{0%,100%{filter:brightness(.7)}52%{filter:brightness(1.35)}}
+@media(max-width:760px){.festive-light-string{left:0;right:0}.festive-light:nth-child(2n){display:none}.festive-light{width:11px}.festive-snow-toggle{right:18px;bottom:28px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.festive-light,.festive-bulb,.festive-snowflake{animation:none!important;will-change:auto!important}.festive-snow-field{display:none}.festive-snow-toggle{transition:none!important}}
