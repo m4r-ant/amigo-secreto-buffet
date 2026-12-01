@@ -1,61 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900" role="img" aria-label="Regalo navideño grabado en oro sobre papel verde">
-  <defs>
-    <radialGradient id="paper" cx="45%" cy="35%" r="85%">
-      <stop stop-color="#285746"/><stop offset=".48" stop-color="#133d31"/><stop offset="1" stop-color="#081c1c"/>
-    </radialGradient>
-    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#ffe6a5"/><stop offset=".23" stop-color="#b37d3b"/><stop offset=".52" stop-color="#ffdc89"/><stop offset=".77" stop-color="#b5753c"/><stop offset="1" stop-color="#f5c878"/>
-    </linearGradient>
-    <linearGradient id="velvet" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#cd4d59"/><stop offset=".44" stop-color="#a12640"/><stop offset="1" stop-color="#651b34"/>
-    </linearGradient>
-    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#946125"/><stop offset=".30" stop-color="#f7d896"/><stop offset=".57" stop-color="#c18a45"/><stop offset=".82" stop-color="#ffdfa1"/><stop offset="1" stop-color="#91612a"/>
-    </linearGradient>
-    <radialGradient id="halo"><stop stop-color="#f0c77d" stop-opacity=".22"/><stop offset="1" stop-color="#edc577" stop-opacity="0"/></radialGradient>
-    <pattern id="fibers" width="23" height="31" patternUnits="userSpaceOnUse">
-      <path d="M2 4l3 -1M18 21l2 4M10 28l4 -2" stroke="#f3e2bd" stroke-width=".6" opacity=".12"/>
-    </pattern>
-  </defs>
-  <rect width="600" height="900" fill="url(#paper)"/>
-  <rect width="600" height="900" fill="url(#fibers)"/>
-  <rect x="24" y="24" width="552" height="852" rx="20" fill="none" stroke="#ceae77" stroke-width="1.5" opacity=".66"/>
-  <rect x="33" y="33" width="534" height="834" rx="14" fill="none" stroke="#f5dba1" stroke-width=".65" opacity=".27"/>
-  <circle cx="300" cy="396" r="247" fill="url(#halo)"/>
-  <circle cx="299" cy="403" r="190" fill="none" stroke="#d3ac68" stroke-width="1.4" opacity=".42"/>
-  <circle cx="299" cy="403" r="173" fill="none" stroke="#e8bc72" stroke-width=".6" stroke-dasharray="3 11" opacity=".28"/>
-  <g fill="none" stroke="#e7c383" stroke-width="1.4" stroke-linecap="round" opacity=".75">
-    <path d="M300 153v42M279 174h42M291 165l18 18M309 165l-18 18"/>
-    <path d="M132 242v21M121 252h22M461 261v23M450 272h22"/>
-    <path d="M485 554v20M475 564h20M119 569v17M110 578h18"/>
-    <path d="M203 169l7 13M390 180l-6 12M179 614l11 -6M414 621l-8 -11"/>
-  </g>
-  <g opacity=".35" stroke="#e7c383" fill="none" stroke-width="1.15">
-    <path d="M143 402h-45M499 402h-45M300 199v-41M300 642v-31"/>
-    <path d="M158 315l-23 -13M443 310l23 -13M156 501l-23 14M441 504l25 14"/>
-    <circle cx="300" cy="403" r="215" stroke-dasharray="1 14"/>
-  </g>
-  <g transform="translate(0 7)">
-    <ellipse cx="301" cy="573" rx="171" ry="26" fill="#041913" opacity=".42"/>
-    <path d="M163 359L299 391 437 359v214c-96 54-184 56-274 0Z" fill="url(#velvet)" stroke="url(#copper)" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M163 359L299 393V605c-47-11-92-25-136-48Z" fill="#ec6971" opacity=".13"/>
-    <path d="M299 393l138-34v214c-41 18-89 29-138 32Z" fill="#551c32" opacity=".27"/>
-    <path d="M272 386l54 0v210c-19 4-35 4-54 0Z" fill="url(#ribbon)" opacity=".94"/>
-    <path d="M147 347l151-47 157 47-156 48Z" fill="#d45161" stroke="url(#copper)" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M275 308L326 308l129 39-155 48-153-48Z" fill="url(#ribbon)"/>
-    <path d="M147 347l151 48 157-48" fill="none" stroke="#ffdda0" stroke-width="3" opacity=".65"/>
-    <path d="M147 347v30l153 51 155-51v-30" fill="none" stroke="url(#copper)" stroke-width="5"/>
-    <path d="M272 387l54 16v19l-54-18Z" fill="#8f632b" opacity=".44"/>
-    <path d="M299 301C260 227 190 240 198 289c5 40 69 38 101 12Z" fill="none" stroke="url(#copper)" stroke-width="18" stroke-linecap="round"/>
-    <path d="M300 300c39-74 108-61 101-13-7 41-68 40-101 13Z" fill="none" stroke="url(#copper)" stroke-width="18" stroke-linecap="round"/>
-    <path d="M299 299c-17 14-26 29-30 44M301 300c17 14 25 29 29 44" fill="none" stroke="#f8db9b" stroke-width="11" stroke-linecap="round"/>
-    <ellipse cx="300" cy="298" rx="22" ry="19" fill="url(#ribbon)" stroke="#fff0b5" stroke-width="2"/>
-    <path d="M181 405l16 4M181 426l12 3M419 412l-14 5M416 440l-12 3" stroke="#ffd89b" stroke-width="1.3" opacity=".45"/>
-  </g>
-  <g fill="none" stroke="url(#copper)" stroke-width="1.4" opacity=".72">
-    <path d="M231 682c-24 7-48 27-55 47M369 682c24 7 48 27 55 47"/>
-    <path d="M162 735q-17-11-32-6M438 735q18-11 32-6"/>
-    <path d="M300 634v46"/>
-    <path d="M293 670l7 9 7-9"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-label="Tarjeta navideña de edición especial, negra con grabado metálico champán">
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#172829"/><stop offset=".4" stop-color="#0a1519"/><stop offset="1" stop-color="#050a10"/>
+  </linearGradient>
+  <radialGradient id="aura" cx=".5" cy=".42" r=".66">
+    <stop stop-color="#597067" stop-opacity=".26"/><stop offset=".53" stop-color="#183031" stop-opacity=".12"/><stop offset="1" stop-color="#020b0d" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#a18b66"/><stop offset=".18" stop-color="#f6e6c4"/><stop offset=".37" stop-color="#a78d60"/><stop offset=".56" stop-color="#f1d6a4"/><stop offset=".76" stop-color="#816d50"/><stop offset="1" stop-color="#e7d2a8"/>
+  </linearGradient>
+  <linearGradient id="boxFace" x1=".1" y1=".1" x2=".95" y2="1">
+    <stop stop-color="#283c3b"/><stop offset=".62" stop-color="#101e21"/><stop offset="1" stop-color="#0a1317"/>
+  </linearGradient>
+  <linearGradient id="plum" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#895352"/><stop offset="1" stop-color="#382b34"/>
+  </linearGradient>
+  <linearGradient id="lightLine" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#fff8df" stop-opacity=".76"/><stop offset=".6" stop-color="#aa9770" stop-opacity=".27"/><stop offset="1" stop-color="#fff4d2" stop-opacity=".5"/>
+  </linearGradient>
+  <pattern id="micro" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M0 24L24 0" stroke="#e0d2ae" stroke-width=".5" opacity=".024"/>
+  </pattern>
+  <pattern id="dots" width="51" height="51" patternUnits="userSpaceOnUse">
+    <circle cx="25.5" cy="25.5" r="1" fill="#d6c4a1" opacity=".18"/>
+  </pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="26"/></filter>
+</defs>
+<rect width="600" height="900" rx="22" fill="url(#base)"/>
+<rect width="600" height="900" rx="22" fill="url(#aura)"/>
+<rect width="600" height="900" rx="22" fill="url(#micro)"/>
+<rect x="34" y="34" width="532" height="832" rx="15" fill="none" stroke="url(#lightLine)" stroke-width="1.2" opacity=".75"/>
+<rect x="44" y="44" width="512" height="812" rx="10" fill="none" stroke="#c6b188" stroke-width=".65" opacity=".26"/>
+<path d="M61 87h61M478 87h61M61 807h61M478 807h61" stroke="url(#foil)" stroke-width="1.4" opacity=".7"/>
+<g fill="#e9d8b4" font-family="Helvetica Neue, Arial, sans-serif" text-anchor="middle">
+  <text x="300" y="107" font-size="13" letter-spacing="5.7" opacity=".85">EDICIÓN ESPECIAL</text>
+  <text x="300" y="134" font-size="10" letter-spacing="4.5" opacity=".45">AMIGO SECRETO · BUFFET</text>
+</g>
+<!-- Architectural concentric rings give the surface restrained, editorial depth -->
+<circle cx="300" cy="373" r="233" fill="#a0c1a2" opacity=".044" filter="url(#soft)"/>
+<circle cx="300" cy="375" r="216" stroke="#c3b087" stroke-width="1" fill="none" opacity=".14"/>
+<circle cx="300" cy="375" r="184" stroke="url(#lightLine)" stroke-width="1.5" fill="none" opacity=".48"/>
+<circle cx="300" cy="375" r="163" stroke="#e3d2ac" stroke-width=".7" stroke-dasharray="2 16" fill="none" opacity=".27"/>
+<circle cx="300" cy="375" r="132" stroke="#c8b18e" stroke-width=".8" fill="none" opacity=".11"/>
+<g stroke="#d9c4a0" stroke-width="1" opacity=".5">
+  <path d="M300 157v34M300 555v29M83 375h31M485 375h32"/>
+  <path d="M143 217l17 17M437 217l-17 17M143 533l17-17M437 533l-17-17" opacity=".38"/>
+</g>
+<!-- Eight-point celestial mark above a gift that feels like engraved metal, not an emoji -->
+<g transform="translate(300 201)" fill="none" stroke="url(#foil)" stroke-width="2">
+  <path d="M0 -21L4 -4L21 0L4 4L0 21L-4 4L-21 0L-4 -4Z"/>
+  <circle r="3" fill="#e6c995" stroke="none"/>
+</g>
+<g transform="translate(0 20)" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="300" cy="518" rx="149" ry="30" fill="#000" opacity=".4" filter="url(#soft)"/>
+  <!-- low-poly present shell -->
+  <path d="M173 335l127 45l127-45v168l-127 62l-127-62Z" fill="url(#boxFace)" stroke="url(#foil)" stroke-width="2.6"/>
+  <path d="M173 335l127 45v185l-127-62Z" fill="#273838" opacity=".63"/>
+  <path d="M300 380l127-45v168l-127 62Z" fill="#0b151b" opacity=".64"/>
+  <path d="M300 380v185" stroke="url(#foil)" stroke-width="1.8" opacity=".7"/>
+  <path d="M176 339l124-44l124 44l-124 46Z" fill="#32423f" stroke="url(#foil)" stroke-width="2.6"/>
+  <!-- one narrow metallic ribbon: elegant and dimensional -->
+  <path d="M281 302l19-7l19 7l-19 80Z" fill="url(#plum)" opacity=".82"/>
+  <path d="M288 375l12 5l12-5v184l-12 6l-12-6Z" fill="url(#foil)" opacity=".87"/>
+  <path d="M301 383v178" stroke="#ffefd0" stroke-width="1" opacity=".63"/>
+  <path d="M173 339l127 46l127-46" stroke="#edd7b0" stroke-width="1.3" fill="none" opacity=".68"/>
+  <path d="M173 353l127 46l127-46" stroke="#d9c6a4" stroke-width=".75" fill="none" opacity=".35"/>
+  <!-- architectural ribbon bow, lighter than a cartoon bow -->
+  <path d="M300 290C255 230 202 247 228 290c12 19 43 24 72 0Z" fill="none" stroke="url(#foil)" stroke-width="7.5"/>
+  <path d="M300 290c42-58 95-44 72-2c-12 20-43 26-72 2Z" fill="none" stroke="url(#foil)" stroke-width="7.5"/>
+  <path d="M295 294l-20 45M305 294l20 45" stroke="url(#foil)" stroke-width="6" opacity=".91"/>
+  <circle cx="300" cy="291" r="10" fill="#e7d2a6" stroke="#806d50" stroke-width="1"/>
+  <!-- minimal highlight lines -->
+  <path d="M198 386v93M403 391v91" stroke="#b7b8a0" stroke-width="1" opacity=".28"/>
+  <path d="M214 395l32 12M351 409l32-12" stroke="#d5c4a8" stroke-width=".8" opacity=".25"/>
+</g>
+<!-- subtle typographic rules in the lower label area -->
+<path d="M145 622h310" stroke="url(#lightLine)" stroke-width="1" opacity=".48"/>
+<g fill="none" stroke="#e8d5a8" stroke-width="1" opacity=".52">
+  <path d="M300 600v9M300 635v10"/>
+  <path d="M291 612h18"/>
+</g>
+<path d="M145 804h310" stroke="url(#lightLine)" stroke-width="1" opacity=".46"/>
+<g font-family="Helvetica Neue, Arial, sans-serif" text-anchor="middle" fill="#f0dbb3">
+  <text x="300" y="833" font-size="10" letter-spacing="4.3" opacity=".78">UNA NOCHE PARA RECORDAR</text>
+  <text x="300" y="861" font-size="8" letter-spacing="3" opacity=".42">MOMENTOS · SORPRESAS · JUNTOS</text>
+</g>
+<g fill="none" stroke="url(#foil)" stroke-width="1.4" opacity=".74">
+  <path d="M76 76h24M76 76v24M524 76h-24M524 76v24M76 824h24M76 824v-24M524 824h-24M524 824v-24"/>
+</g>
 </svg>
