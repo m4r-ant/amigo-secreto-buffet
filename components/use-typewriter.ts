@@ -13,7 +13,7 @@ export function useTypewriter(text: string, speed = 38, startDelay = 600) {
     }
 
     setCount(0);
-    let interval: ReturnType<typeof setInterval> | undefined;
+    let interval: number | undefined;
     const delay = window.setTimeout(() => {
       interval = window.setInterval(() => {
         setCount((previous) => {
