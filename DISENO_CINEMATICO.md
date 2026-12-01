@@ -23,3 +23,7 @@ El diseño adapta una referencia de agencia creativa a nuestra aplicación navid
 7. Comprueba npm run build.
 
 La web sigue siendo una maqueta interactiva: no hay sorteos reales ni datos persistentes. El video y las tipografías son externos y tienen alternativas visuales cuando fallan.
+
+## Edición Obsidiana — refinamiento visual
+
+La tarjeta del hero usa un fondo oscuro de obsidiana con marcos y un regalo geométrico grabado en color champán. Se conserva el efecto interactivo 2.5D y los controles de reproducción/restablecimiento, ahora unificados con la paleta. Las cinco opciones de la portada se agrupan en dos llamadas a la acción destacadas y tres enlaces secundarios discretos. En móvil, las acciones principales se apilan para mejorar la lectura y las áreas táctiles.

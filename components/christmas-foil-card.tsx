@@ -227,7 +227,7 @@ export function ChristmasFoilCard() {
         ref={card}
         className="christmas-foil-card"
         role="img"
-        aria-label="Tarjeta navideña en papel verde pino, con regalo rojo grabado en dorado y letras Navidad. Interactúa con el cursor, arrastra horizontalmente o usa las flechas para inclinarla. Enter reproduce el efecto; Inicio o Escape la restablecen."
+        aria-label="Tarjeta navideña de edición especial en obsidiana, con un regalo grabado en metal champán y el lema La noche es nuestra. Interactúa con el cursor, arrastra para inclinarla o usa las flechas del teclado. Enter reproduce el efecto; Inicio o Escape la restablecen."
         tabIndex={0}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
@@ -239,7 +239,7 @@ export function ChristmasFoilCard() {
       >
         <div className="christmas-foil-face">
           {active && ready && <img src="/images/christmas-foil-art.svg" alt="" draggable={false} className="christmas-foil-art"/>}
-          <div className="christmas-foil-word" aria-hidden="true">Navidad</div>
+          <div className="christmas-foil-word" aria-hidden="true"><span>La noche es</span><strong>nuestra.</strong></div>
           <div className="christmas-foil-shimmer" aria-hidden="true"/>
           <div className="christmas-foil-iridescence" aria-hidden="true"/>
           <div className="christmas-foil-rim" aria-hidden="true"/>
@@ -249,9 +249,9 @@ export function ChristmasFoilCard() {
     <div className="christmas-foil-controls" aria-label="Controles de animación de tarjeta navideña">
       <button type="button" onClick={phase === "playing" ? pause : play} disabled={!ready || !active} aria-label={phase === "playing" ? "Pausar demostración" : phase === "paused" ? "Reanudar demostración" : "Reproducir demostración"}>
         {phase === "playing" ? <Pause size={17}/> : <Play size={17}/>}
-        <span>{phase === "playing" ? "Pausar" : phase === "paused" ? "Reanudar" : "Reproducir"}</span>
+        <span>{phase === "playing" ? "Pausar" : phase === "paused" ? "Continuar" : "Ver efecto"}</span>
       </button>
-      <button type="button" onClick={reset} aria-label="Restablecer tarjeta"><RotateCcw size={16}/><span>Reiniciar</span></button>
+      <button type="button" onClick={reset} aria-label="Restablecer tarjeta"><RotateCcw size={16}/><span>Restablecer</span></button>
     </div>
   </div>;
 }

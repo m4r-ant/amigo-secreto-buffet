@@ -262,3 +262,175 @@ h1,h2,h3,h4,p,a,span { font-family: inherit }
   .mainframe-mobile-menu,.mainframe-hamburger span,.cinematic-pill,.cinematic-pill-row { transition:none!important }
   .cinematic-pill-row { opacity:1!important; transform:none!important }
 }
+
+
+/* ================================================================
+   Obsidian Edition: coherent hierarchy between hero/card/CTAs
+   ================================================================ */
+.cinematic-home .cinematic-pill-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  gap: 15px;
+  max-width: 650px;
+  margin: 12px 0 0;
+}
+.cinematic-hero-primary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 11px;
+  width: 100%;
+}
+.cinematic-hero-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 21px;
+  min-height: 50px;
+  padding: 13px 17px 13px 22px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: .005em;
+  line-height: 1.25;
+  white-space: nowrap;
+  transition: border-color .25s,background-color .25s,color .25s,transform .25s,box-shadow .25s;
+}
+.cinematic-hero-action svg { flex: none; transition: transform .25s ease }
+.cinematic-hero-action:hover svg { transform: translate(2px,-2px) }
+.cinematic-hero-action:hover { transform: translateY(-2px) }
+.cinematic-hero-action-primary {
+  color: #111b1c;
+  background: linear-gradient(112deg,#f7e9d0,#dfc396);
+  border-color: #f2dfbb;
+  box-shadow: 0 12px 35px rgba(0,0,0,.22);
+}
+.cinematic-hero-action-primary:hover {
+  color: #0b1416;
+  background: #fff2db;
+  box-shadow: 0 15px 38px rgba(0,0,0,.25);
+}
+.cinematic-hero-action-secondary {
+  color: #faf8f2;
+  background: rgba(14,22,25,.32);
+  border-color: rgba(243,229,206,.66);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.cinematic-hero-action-secondary:hover {
+  color: #121d20;
+  background: #f5eee0;
+  border-color: #f5eee0;
+}
+.cinematic-hero-secondary-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 0 2px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(247,246,240,.71);
+}
+.cinematic-hero-secondary-actions a,
+.cinematic-link-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 30px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+  font-weight: 400;
+  white-space: nowrap;
+  transition: color .2s ease;
+}
+.cinematic-hero-secondary-actions a:hover,
+.cinematic-link-copy:hover { color: #fff5dc }
+.cinematic-hero-secondary-actions a svg {
+  width: 12px;
+  height: 12px;
+  stroke-width: 1.4;
+}
+.cinematic-link-copy svg { width: 13px; height: 13px }
+.cinematic-links-rule {
+  flex: none;
+  width: 1px;
+  height: 15px;
+  background: rgba(255,255,255,.27);
+}
+.cinematic-hero-action:focus-visible,
+.cinematic-hero-secondary-actions a:focus-visible,
+.cinematic-link-copy:focus-visible { outline: 2px solid #f7ddaa; outline-offset: 4px }
+
+/* The surrounding information cards share the same champagne-edged glass finish. */
+.cinematic-home .floating-tag {
+  background: rgba(12,19,22,.79);
+  border: 1px solid rgba(232,211,173,.31);
+  border-radius: 9px;
+  box-shadow: 0 16px 40px rgba(0,0,0,.32);
+}
+.cinematic-home .tag-icon {
+  color: #e6d0a6;
+  background: rgba(232,207,161,.13);
+}
+.cinematic-home .hero-visual-outline {
+  border-color: rgba(234,215,173,.19);
+  box-shadow: 0 0 0 45px rgba(239,213,164,.029),0 0 0 89px rgba(239,213,164,.022);
+  opacity: .76;
+}
+.cinematic-home .hero-visual-halo {
+  background: radial-gradient(circle,rgba(215,178,118,.15) 0%,rgba(208,190,153,.055) 40%,transparent 69%);
+}
+.cinematic-home .cta-panel .cinematic-pill-white {
+  color: #152022;
+  background: #e8d1a8;
+  border: 1px solid #eedbbd;
+  min-height: 47px;
+  font-size: 14px;
+}
+.cinematic-home .cta-panel .cinematic-pill-white:hover {
+  color: #0c1316;
+  background: #fff0d6;
+}
+.mainframe-contact { color: #f4e5cc }
+.cinematic-app .organizer-action .button-gold {
+  background: #ead4ad;
+  border-color: #ead4ad;
+}
+.cinematic-app .organizer-action .button-gold:hover {
+  color: #10201f;
+  background: #fff0d5;
+  border-color: #fff0d5;
+}
+.cinematic-app .button-dark {
+  color: #152022;
+  background: #e8d3b0;
+  border-color: #e8d3b0;
+}
+.cinematic-app .button-dark:hover {
+  color: #101819;
+  background: #fff0d7;
+  border-color: #fff0d7;
+}
+@media (max-width: 767px) {
+  .cinematic-home .cinematic-pill-row { align-items: flex-start; gap: 14px }
+  .cinematic-hero-primary-actions { gap: 10px }
+  .cinematic-hero-action { min-height: 48px; font-size: 13px; gap: 12px; padding: 11px 16px 11px 19px }
+  .cinematic-hero-secondary-actions { gap: 8px 16px }
+}
+@media (max-width: 420px) {
+  .cinematic-hero-primary-actions { flex-direction: column; align-items: stretch }
+  .cinematic-hero-action { width: 100%; justify-content: space-between; min-height: 48px; }
+  .cinematic-hero-secondary-actions { gap: 6px 14px; }
+  .cinematic-links-rule { display: none }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-hero-action,.cinematic-hero-action svg,.cinematic-hero-secondary-actions a,.cinematic-link-copy { transition: none!important }
+  .cinematic-hero-action:hover,.cinematic-hero-action:hover svg { transform: none!important }
+}
