@@ -8,6 +8,7 @@ import {
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import "@/components/organizer-festive.css";
+import { CinematicTypewriter } from "@/components/cinematic-ui";
 
 const initialPeople = ["Andrea", "María", "Carlos", "Lucía", "Pedro", "Valeria"];
 const sampleDishes = ["Arroz árabe", "Chancho al horno", "Ensalada navideña", "Bebidas", "Panetón", "Puré de manzana"];
@@ -32,15 +33,16 @@ export default function Organize() {
   };
 
   return (
-    <div className="site-shell app-page">
+    <div className="site-shell app-page cinematic-app">
       <SiteHeader/>
       <main className="container dashboard-main">
         <Link href="/" className="back-link"><ArrowLeft size={16}/> Volver al inicio</Link>
-        <div className="dashboard-header">
+        <div className="dashboard-header cinematic-page-heading">
           <div>
+            <p className="cinematic-blurred-intro">Aquí comienza una noche especial.<br/>Tu celebración, a tu manera.</p>
             <span className="eyebrow eyebrow-dark">EL ANFITRIÓN / VISTA DE EJEMPLO</span>
-            <h1>Organiza algo memorable.</h1>
-            <p>Prepara los detalles de tu celebración, reúne a los invitados y organiza las sorpresas.</p>
+            <h1>Hagamos algo <em>memorable.</em></h1>
+            <CinematicTypewriter text="Una fecha, tus invitados y las sorpresas por organizar. Todo comienza aquí." compact speed={26} startDelay={300}/>
           </div>
           <span className="demo-badge"><ShieldCheck size={15}/> Demostración sin guardado</span>
         </div>
