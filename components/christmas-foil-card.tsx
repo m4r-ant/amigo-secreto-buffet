@@ -227,7 +227,7 @@ export function ChristmasFoilCard() {
         ref={card}
         className="christmas-foil-card"
         role="img"
-        aria-label="Tarjeta navideña de edición especial en obsidiana, con un regalo grabado en metal champán y el título Noche de Magia. Interactúa con el cursor, arrastra para inclinarla o usa las flechas del teclado. Enter reproduce el efecto; Inicio o Escape la restablecen."
+        aria-label="Tarjeta navideña de edición especial en obsidiana, con un regalo grabado en metal champán y el lema La noche es nuestra. Interactúa con el cursor, arrastra para inclinarla o usa las flechas del teclado. Enter reproduce el efecto; Inicio o Escape la restablecen."
         tabIndex={0}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
