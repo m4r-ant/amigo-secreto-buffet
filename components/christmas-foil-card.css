@@ -1,46 +1,204 @@
-/* Scoped festive foil treatment. Existing hero and sections are unaffected. */
-.christmas-foil-section{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;gap:16px}
-.christmas-foil-perspective{perspective:1500px;perspective-origin:50% 50%;width:100%;display:grid;place-items:center;padding:30px 0 10px;min-height:445px}
-.christmas-foil-card{
-  --foil-rx:0deg;--foil-ry:0deg;--foil-z:0px;--foil-scale:1;--foil-hover:0;--foil-shine-x:50%;
-  --foil-shadow-y:8px;--foil-shadow-blur:16px;--foil-shadow-color:rgba(0,0,0,.28);
-  --foil-rim:0;--foil-glow:0px;--foil-glow-alpha:0;
-  width:min(272px,65vw);aspect-ratio:2/3;position:relative;border-radius:4%;outline:none;
-  transform-style:preserve-3d;transform:translateZ(var(--foil-z)) rotateX(var(--foil-rx)) rotateY(var(--foil-ry)) scale(var(--foil-scale));
-  transition:transform .2s cubic-bezier(.22,1,.36,1),filter .2s cubic-bezier(.22,1,.36,1);
-  filter:drop-shadow(0 var(--foil-shadow-y) var(--foil-shadow-blur) var(--foil-shadow-color));
-  cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;will-change:transform;
+/* Edición Obsidiana: tarjeta editorial de metal champán para el hero cinematográfico. */
+.christmas-foil-section {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 13px;
 }
-.christmas-foil-card:active{cursor:grabbing}
-.christmas-foil-card:focus-visible{outline:3px solid #f5dcaa;outline-offset:9px}
-.christmas-foil-face{position:absolute;inset:0;overflow:hidden;border-radius:4%;isolation:isolate;background:radial-gradient(circle at 48% 35%,#275642,#0a2924 70%,#081b1c)}
-.christmas-foil-art{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;pointer-events:none}
-.christmas-foil-word{position:absolute;bottom:12%;left:0;width:100%;text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:clamp(37px,4vw,55px);font-style:italic;letter-spacing:-.06em;font-weight:400;color:#f5d39a;text-shadow:0 1px 1px #78421e,0 3px 14px #e6b86a33;pointer-events:none;white-space:nowrap;z-index:2}
-.christmas-foil-shimmer,.christmas-foil-iridescence,.christmas-foil-rim{position:absolute;inset:0;pointer-events:none}
-.christmas-foil-shimmer{z-index:3;background:linear-gradient(102deg,transparent 36%,rgba(255,255,255,.28) 46%,rgba(255,255,255,.62) 50%,rgba(255,255,255,.28) 54%,transparent 64%);background-size:260% 100%;background-position-x:var(--foil-shine-x);mix-blend-mode:screen;opacity:calc(.85 * var(--foil-hover));transition:opacity .25s}
-.christmas-foil-iridescence{z-index:4;background:linear-gradient(115deg,rgba(170,106,240,.42),transparent 38%,rgba(255,118,168,.37) 48%,transparent 62%,rgba(255,202,99,.4) 75%,rgba(99,222,233,.37));mix-blend-mode:color-dodge;opacity:calc(.7 * var(--foil-hover));transition:opacity .3s}
-.christmas-foil-rim{z-index:5;border:1.5px solid rgba(255,234,180,var(--foil-rim));border-radius:4%;box-shadow:inset 0 0 var(--foil-glow) rgba(247,204,128,var(--foil-glow-alpha));}
-.christmas-foil-controls{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px}
-.christmas-foil-controls button{min-height:44px;padding:10px 16px;display:inline-flex;gap:8px;justify-content:center;align-items:center;color:#f6e7c3;background:#ffffff12;border:1px solid #f6e7c34f;border-radius:999px;font:600 11px "Segoe UI",Arial,sans-serif;letter-spacing:.3px;transition:background-color .2s}
-.christmas-foil-controls button:hover:not(:disabled){background:#ffffff26}
-.christmas-foil-controls button:focus-visible{outline:3px solid #f5dcaa;outline-offset:3px}
-.christmas-foil-controls button:disabled{opacity:.45;cursor:not-allowed}
-@media(max-width:760px){
-  .christmas-foil-perspective{min-height:408px;padding:10px 0}
-  .christmas-foil-card{width:min(250px,64vw)}
-  .christmas-foil-word{font-size:44px}
-  .christmas-foil-section{transform:none;gap:9px}
+.christmas-foil-perspective {
+  width: 100%;
+  display: grid;
+  place-items: center;
+  padding: 24px 0 6px;
+  min-height: 463px;
+  perspective: 1450px;
+  perspective-origin: center center;
 }
-@media(max-width:420px){
-  .christmas-foil-perspective{min-height:354px;padding:7px 0}
-  .christmas-foil-card{width:min(220px,59vw)}
-  .christmas-foil-word{font-size:38px}
-  .christmas-foil-section{transform:none;gap:6px}
-  .christmas-foil-controls button{padding:10px 13px}
+.christmas-foil-card {
+  --foil-rx: 0deg;
+  --foil-ry: 0deg;
+  --foil-z: 0px;
+  --foil-scale: 1;
+  --foil-hover: 0;
+  --foil-shine-x: 50%;
+  --foil-shadow-y: 8px;
+  --foil-shadow-blur: 16px;
+  --foil-shadow-color: rgba(0,0,0,.3);
+  --foil-rim: 0;
+  --foil-glow: 0px;
+  --foil-glow-alpha: 0;
+  position: relative;
+  width: min(289px, 66vw);
+  aspect-ratio: 2 / 3;
+  border-radius: 11px;
+  border: 1px solid rgba(231,213,177,.52);
+  outline: none;
+  transform-style: preserve-3d;
+  transform: translateZ(var(--foil-z)) rotateX(var(--foil-rx)) rotateY(var(--foil-ry)) scale(var(--foil-scale));
+  transition: transform .24s cubic-bezier(.22,1,.36,1), filter .24s cubic-bezier(.22,1,.36,1);
+  filter: drop-shadow(0 var(--foil-shadow-y) var(--foil-shadow-blur) var(--foil-shadow-color));
+  box-shadow: 0 0 0 5px rgba(236,226,206,.045), 0 0 48px rgba(225,191,132,.075);
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  will-change: transform;
 }
-@media(prefers-reduced-motion:reduce){
-  .christmas-foil-card{transition:none!important;transform:none!important;filter:drop-shadow(0 8px 16px rgba(0,0,0,.28))!important;will-change:auto}
-  .christmas-foil-shimmer,.christmas-foil-iridescence{opacity:0!important;transition:none!important}
-  .christmas-foil-rim{opacity:0!important}
-  .christmas-foil-controls button{transition:none!important}
+.christmas-foil-card:active { cursor: grabbing }
+.christmas-foil-card:focus-visible { outline: 3px solid #e9cfa0; outline-offset: 8px }
+.christmas-foil-face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 10px;
+  background:
+    radial-gradient(circle at 50% 38%,rgba(54,79,75,.38),transparent 62%),
+    linear-gradient(140deg,#19282a,#090f15 75%);
+}
+.christmas-foil-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+/* Designed to sit between the SVG's horizontal engravings. */
+.christmas-foil-word {
+  position: absolute;
+  z-index: 2;
+  left: 3%;
+  right: 3%;
+  bottom: 13.2%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  text-align: center;
+  pointer-events: none;
+  white-space: nowrap;
+  color: #e6d2ab;
+  text-shadow: 0 1px 1px #0007, 0 6px 22px rgba(237,194,127,.13);
+}
+.christmas-foil-word span {
+  font-family: var(--font-body, "Helvetica Neue", Arial, sans-serif);
+  font-size: clamp(14px, 1.45vw, 17px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: .04em;
+}
+.christmas-foil-word strong {
+  font-family: var(--font-body, "Helvetica Neue", Arial, sans-serif);
+  font-size: clamp(31px, 3.5vw, 42px);
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: -.065em;
+}
+.christmas-foil-shimmer,
+.christmas-foil-iridescence,
+.christmas-foil-rim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.christmas-foil-shimmer {
+  z-index: 3;
+  border-radius: 10px;
+  background: linear-gradient(
+    104deg,transparent 29%,
+    rgba(248,232,194,.05) 41%,
+    rgba(247,237,209,.19) 49%,
+    rgba(255,250,224,.34) 51%,
+    rgba(243,226,181,.05) 59%,
+    transparent 74%
+  );
+  background-size: 285% 100%;
+  background-position-x: var(--foil-shine-x);
+  mix-blend-mode: screen;
+  opacity: calc(.86 * var(--foil-hover));
+  transition: opacity .3s;
+}
+.christmas-foil-iridescence {
+  z-index: 4;
+  border-radius: 10px;
+  background: linear-gradient(115deg,rgba(128,158,147,.11),transparent 39%,rgba(246,215,161,.26) 52%,transparent 70%,rgba(187,198,177,.09));
+  mix-blend-mode: screen;
+  opacity: calc(.59 * var(--foil-hover));
+  transition: opacity .3s;
+}
+.christmas-foil-rim {
+  z-index: 5;
+  border-radius: 10px;
+  border: 1px solid rgba(244,227,191,var(--foil-rim));
+  box-shadow: inset 0 0 var(--foil-glow) rgba(249,228,190,var(--foil-glow-alpha));
+}
+.christmas-foil-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 45px;
+}
+.christmas-foil-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 39px;
+  padding: 9px 17px;
+  color: #f0e7d6;
+  background: rgba(15,22,25,.72);
+  border: 1px solid rgba(238,223,190,.43);
+  border-radius: 999px;
+  font: 500 12px var(--font-body, "Helvetica Neue", Arial, sans-serif);
+  letter-spacing: .01em;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: color .22s, border-color .22s, background .22s, transform .22s;
+}
+.christmas-foil-controls button:first-child {
+  color: #101c20;
+  background: #e6d2a9;
+  border-color: #e6d2a9;
+}
+.christmas-foil-controls button:hover:not(:disabled) {
+  border-color: #ead7b7;
+  background: rgba(241,226,195,.16);
+  transform: translateY(-2px);
+}
+.christmas-foil-controls button:first-child:hover:not(:disabled) {
+  background: #f6e8ca;
+  border-color: #f6e8ca;
+}
+.christmas-foil-controls button:focus-visible {
+  outline: 2px solid #f1daa8;
+  outline-offset: 4px;
+}
+.christmas-foil-controls button:disabled { opacity: .5; cursor: not-allowed }
+@media (max-width: 760px) {
+  .christmas-foil-perspective { min-height: 427px; padding: 18px 0 3px }
+  .christmas-foil-card { width: min(262px, 64vw) }
+  .christmas-foil-section { gap: 9px; transform: none }
+  .christmas-foil-word strong { font-size: 36px }
+  .christmas-foil-word span { font-size: 15px }
+}
+@media (max-width: 420px) {
+  .christmas-foil-perspective { min-height: 355px; padding: 10px 0 0 }
+  .christmas-foil-card { width: min(218px, 61vw) }
+  .christmas-foil-word strong { font-size: 30px }
+  .christmas-foil-word span { font-size: 13px }
+  .christmas-foil-section { gap: 8px }
+  .christmas-foil-controls button { min-height: 38px; padding: 8px 13px; font-size: 11px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .christmas-foil-card { transition: none!important; transform: none!important; filter: drop-shadow(0 10px 22px rgba(0,0,0,.35))!important; will-change: auto }
+  .christmas-foil-shimmer,.christmas-foil-iridescence { opacity: 0!important; transition: none!important }
+  .christmas-foil-rim { opacity: 0!important }
+  .christmas-foil-controls button { transition: none!important }
 }
