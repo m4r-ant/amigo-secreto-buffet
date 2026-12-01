@@ -8,6 +8,7 @@ import {
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { PresentReveal } from "@/components/present-reveal";
+import { CinematicTypewriter } from "@/components/cinematic-ui";
 
 export default function Participate() {
   const [revealed, setRevealed] = useState(false);
@@ -16,15 +17,16 @@ export default function Participate() {
   const [saved, setSaved] = useState(false);
 
   return (
-    <div className="site-shell app-page">
+    <div className="site-shell app-page cinematic-app">
       <SiteHeader />
       <main className="container dashboard-main">
         <Link href="/" className="back-link"><ArrowLeft size={16}/> Volver al inicio</Link>
-        <div className="dashboard-header">
+        <div className="dashboard-header cinematic-page-heading">
           <div>
+            <p className="cinematic-blurred-intro">Hola, Andrea, qué bueno verte.<br/>La sorpresa está por empezar.</p>
             <span className="eyebrow eyebrow-dark">TU EXPERIENCIA / VISTA DE EJEMPLO</span>
-            <h1>Tu Navidad, a tu manera.</h1>
-            <p>Hola, Andrea. Aquí encontrarás tu amigo secreto, el plato que llevarás y tu lista de deseos.</p>
+            <h1>La ilusión también <em>se comparte.</em></h1>
+            <CinematicTypewriter text="Un regalo por descubrir, una mesa por compartir y una lista de deseos que es muy tuya." compact speed={26} startDelay={300}/>
           </div>
           <span className="demo-badge"><ShieldCheck size={15}/> Demostración sin guardado</span>
         </div>

@@ -1,5 +1,7 @@
 # 🎄 Amigo Secreto + Buffet
 
+**Estilo cinematográfico:** [guía de diseño y pruebas](./DISENO_CINEMATICO.md).
+
 Aplicación web para organizar un intercambio de regalos navideños y distribuir los aportes de un buffet entre los participantes.
 
 ## Estado
