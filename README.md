@@ -6,9 +6,9 @@ Aplicación web para organizar un intercambio de regalos navideños y distribuir
 
 ## Estado
 
-**Etapa 1: maquetación (MVP visual).** Las vistas y las interacciones en esta etapa son demostrativas: todavía no hay autenticación, base de datos, sorteos reales ni persistencia.
+**Demo funcional de organización.** En el navegador puedes editar la lista de invitados, generar un sorteo uno a uno sin autoasignaciones y repartir los platos de ejemplo. Usa nombres ficticios: el organizador puede consultar todas las asignaciones y la sesión se pierde al recargar.
 
-## Qué tendrá
+## Alcance previsto
 
 - **Invitaciones:** el organizador crea un evento y comparte un enlace con los participantes.
 - **Amigo secreto:** sorteo uno a uno, sin asignarse a sí mismo y con asignaciones confidenciales.
@@ -48,7 +48,15 @@ Abrir http://localhost:3000
 
 - `/` — página principal navideña
 - `/participar` — prototipo de experiencia del participante
-- `/organizar` — prototipo del panel del organizador
+- `/organizar` — configuración y sorteo de prueba con reparto del buffet
+
+## Probar la demo
+
+1. Abre `/organizar`, cambia el presupuesto y edita los invitados.
+2. Genera un sorteo con dos o más invitados y despliega las parejas. Cada invitado debe aparecer una vez como destinatario.
+3. Revisa el reparto del buffet. Si cambias la lista de invitados, genera un sorteo nuevo.
+
+Ejecuta `node --test tests/event-draw.test.mjs` para probar las reglas del sorteo.
 
 ## Próximos pasos
 
